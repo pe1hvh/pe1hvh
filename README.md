@@ -52,7 +52,7 @@ Active in **NoodNet Zwolle** (emergency communications) and **DOMCA** (Dutch Ope
 
 <img src="cards/header-other.svg" alt="Other">
 
-<table><tr><td><a href="https://github.com/pe1hvh/chirp"><img src="cards/chirp.svg" alt="chirp"></a></td><td><a href="https://github.com/pe1hvh/chirp_radtel_rt950pro"><img src="cards/chirp_radtel_rt950pro.svg" alt="chirp_radtel_rt950pro"></a></td></tr></table>
+<table><tr><td><a href="https://github.com/pe1hvh/chirp_radtel_rt950pro"><img src="cards/chirp_radtel_rt950pro.svg" alt="chirp_radtel_rt950pro"></a></td><td><a href="https://github.com/pe1hvh/chirp"><img src="cards/chirp.svg" alt="chirp"></a></td></tr></table>
 <table><tr><td><a href="https://github.com/pe1hvh/javaPolar"><img src="cards/javaPolar.svg" alt="javaPolar"></a></td></tr></table>
 
 
